@@ -1,0 +1,15 @@
+# Versions exercised for policy retrieval and MCP (business services synthetic).
+langchain==1.7.0
+langchain-core==1.9.5
+langchain-postgres==0.0.19
+psycopg[binary]==3.3.10
+python-dotenv==1.2.4
+PyYAML==6.0.3
+# Existing SDK dependency set, pinned because MCP code imports these directly.
+mcp==1.30.0
+pydantic==2.14.4
+jsonschema==4.26.0
+httpx==0.29.0
+# LangGraph runtime exercised by the workflow end-to-end tests.
+langgraph==1.3.4
+# The built-in OpenAI text-embedding-3-small adapter uses HTTPX; no extra provider package needed.

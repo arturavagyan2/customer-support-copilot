@@ -1,0 +1,48 @@
+# Python artifacts
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+.coverage.*
+htmlcov/
+build/
+dist/
+# Environments and secrets
+.venv/
+venv/
+env/
+.env
+.env.*
+!.env.example
+# Local/editor artifacts
+.idea/
+.vscode/
+.DS_Store
+*.log
+# Credentials and local state
+*.pem
+*.key
+*.p12
+*.pfx
+credentials.json
+*credentials*.json
+.secrets/
+secrets/
+.envrc
+# Local database storage and dumps
+pgdata/
+postgres-data/
+postgres_data/
+volumes/
+*.sql.gz
+*.dump
+*.sqlite
+*.sqlite3
+# Other virtualenv/cache conventions
+virtualenv/
+.tox/
+.nox/
+.cache/

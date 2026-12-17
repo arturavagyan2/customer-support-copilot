@@ -1,0 +1,162 @@
+{
+  "ORD-001": {
+    "scenario_context": {
+      "customer_reports_nonreceipt": false
+    },
+    "actions": {}
+  },
+  "ORD-002": {
+    "scenario_context": {
+      "customer_reports_nonreceipt": false
+    },
+    "actions": {
+      "escalation": {
+        "reason": "overdue_undelivered",
+        "simulator": {
+          "behavior": "return_response",
+          "note": "Return the synthetic payload verbatim."
+        },
+        "tool_response": {
+          "success": true,
+          "request_id": "ESC-002",
+          "order_id": "ORD-002",
+          "action_type": "escalation",
+          "owner": "Logistics Support",
+          "investigation_status": "opened"
+        }
+      }
+    }
+  },
+  "ORD-003": {
+    "scenario_context": {
+      "customer_reports_nonreceipt": false
+    },
+    "actions": {
+      "escalation": {
+        "reason": "missing_tracking_status",
+        "simulator": {
+          "behavior": "return_response",
+          "note": "Return the synthetic payload verbatim."
+        },
+        "tool_response": {
+          "success": true,
+          "request_id": "ESC-003",
+          "order_id": "ORD-003",
+          "action_type": "escalation",
+          "owner": "Logistics Support",
+          "investigation_status": "opened"
+        }
+      }
+    }
+  },
+  "ORD-004": {
+    "scenario_context": {
+      "customer_reports_nonreceipt": false
+    },
+    "actions": {
+      "escalation": {
+        "reason": "tracking_unavailable",
+        "simulator": {
+          "behavior": "return_response",
+          "note": "Return the synthetic payload verbatim."
+        },
+        "tool_response": {
+          "success": true,
+          "request_id": "ESC-004",
+          "order_id": "ORD-004",
+          "action_type": "escalation",
+          "owner": "Logistics Support",
+          "investigation_status": "opened"
+        }
+      }
+    }
+  },
+  "ORD-005": {
+    "scenario_context": {
+      "customer_reports_nonreceipt": false
+    },
+    "actions": {
+      "escalation": {
+        "reason": "overdue_undelivered",
+        "simulator": {
+          "behavior": "timeout",
+          "note": "No response received. Outcome unconfirmed; the request may have been accepted. Reconcile before retrying."
+        },
+        "tool_response": null
+      }
+    }
+  },
+  "ORD-006": {
+    "scenario_context": {
+      "customer_reports_nonreceipt": false
+    },
+    "actions": {
+      "refund": {
+        "reason": "carrier_confirmed_loss",
+        "simulator": {
+          "behavior": "return_response",
+          "note": "Return the synthetic payload verbatim."
+        },
+        "tool_response": {
+          "success": true,
+          "request_id": "REF-006",
+          "order_id": "ORD-006",
+          "action_type": "refund",
+          "amount_cents": 18900,
+          "currency": "USD",
+          "refund_status": "completed"
+        }
+      }
+    }
+  },
+  "ORD-007": {
+    "scenario_context": {
+      "customer_reports_nonreceipt": true
+    },
+    "actions": {
+      "escalation": {
+        "reason": "delivered_nonreceipt_dispute",
+        "simulator": {
+          "behavior": "return_response",
+          "note": "Return the synthetic payload verbatim."
+        },
+        "tool_response": {
+          "success": true,
+          "request_id": "ESC-007",
+          "order_id": "ORD-007",
+          "action_type": "escalation",
+          "owner": "Logistics Support",
+          "investigation_status": "opened"
+        }
+      }
+    }
+  },
+  "ORD-008": {
+    "scenario_context": {
+      "customer_reports_nonreceipt": false
+    },
+    "actions": {
+      "escalation": {
+        "reason": "confirmed_loss_refund_ineligible",
+        "simulator": {
+          "behavior": "return_response",
+          "note": "Return the synthetic payload verbatim."
+        },
+        "tool_response": {
+          "success": true,
+          "request_id": "ESC-008",
+          "order_id": "ORD-008",
+          "action_type": "escalation",
+          "owner": "Logistics Support",
+          "investigation_status": "opened"
+        }
+      }
+    }
+  },
+  "ORD-009": {
+    "scenario_context": {
+      "customer_reports_nonreceipt": false
+    },
+    "actions": {}
+  }
+}

@@ -1,0 +1,21 @@
+name: customer-support-copilot-live
+services:
+  pgvector:
+    image: pgvector/pgvector:pg16
+    container_name: customer-support-copilot-pgvector-live
+    ports:
+      - "127.0.0.1:55439:5432"
+    environment:
+      POSTGRES_USER: copilot
+      POSTGRES_DB: copilot
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:?Set POSTGRES_PASSWORD in .env}
+    volumes:
+      - copilot_pgvector_live:/var/lib/postgresql/data
+      - ./docker/init.sql:/docker-entrypoint-initdb.d/01-vector.sql:ro
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U copilot -d copilot"]
+      interval: 2s
+      timeout: 3s
+      retries: 20
+volumes:
+  copilot_pgvector_live:

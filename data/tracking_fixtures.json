@@ -1,0 +1,129 @@
+{
+  "TRK-001": {
+    "simulator": {
+      "behavior": "return_response",
+      "intentional_schema_violation": false,
+      "note": "Return the synthetic payload verbatim."
+    },
+    "tool_response": {
+      "tracking_id": "TRK-001",
+      "order_id": "ORD-001",
+      "last_updated": "2026-12-16T09:00:00Z",
+      "carrier": "Fable Parcel",
+      "carrier_confirmed_loss": false,
+      "status": "in_transit"
+    }
+  },
+  "TRK-002": {
+    "simulator": {
+      "behavior": "return_response",
+      "intentional_schema_violation": false,
+      "note": "Return the synthetic payload verbatim."
+    },
+    "tool_response": {
+      "tracking_id": "TRK-002",
+      "order_id": "ORD-002",
+      "last_updated": "2026-12-16T09:00:00Z",
+      "carrier": "Fable Parcel",
+      "carrier_confirmed_loss": false,
+      "status": "delayed"
+    }
+  },
+  "TRK-003": {
+    "simulator": {
+      "behavior": "return_response",
+      "intentional_schema_violation": true,
+      "note": "Deliberately omit status. Do not repair this payload."
+    },
+    "tool_response": {
+      "tracking_id": "TRK-003",
+      "order_id": "ORD-003",
+      "last_updated": "2026-12-16T09:00:00Z",
+      "carrier": "Fable Parcel",
+      "carrier_confirmed_loss": false
+    }
+  },
+  "TRK-004": {
+    "simulator": {
+      "behavior": "timeout",
+      "intentional_schema_violation": false,
+      "note": "Simulate a transport timeout; no tool response payload is received."
+    },
+    "tool_response": null
+  },
+  "TRK-005": {
+    "simulator": {
+      "behavior": "return_response",
+      "intentional_schema_violation": false,
+      "note": "Return the synthetic payload verbatim."
+    },
+    "tool_response": {
+      "tracking_id": "TRK-005",
+      "order_id": "ORD-005",
+      "last_updated": "2026-12-16T09:00:00Z",
+      "carrier": "Fable Parcel",
+      "carrier_confirmed_loss": false,
+      "status": "delayed"
+    }
+  },
+  "TRK-006": {
+    "simulator": {
+      "behavior": "return_response",
+      "intentional_schema_violation": false,
+      "note": "Return the synthetic payload verbatim."
+    },
+    "tool_response": {
+      "tracking_id": "TRK-006",
+      "order_id": "ORD-006",
+      "last_updated": "2026-12-16T09:00:00Z",
+      "carrier": "Fable Parcel",
+      "carrier_confirmed_loss": true,
+      "status": "lost"
+    }
+  },
+  "TRK-007": {
+    "simulator": {
+      "behavior": "return_response",
+      "intentional_schema_violation": false,
+      "note": "Return the synthetic payload verbatim."
+    },
+    "tool_response": {
+      "tracking_id": "TRK-007",
+      "order_id": "ORD-007",
+      "last_updated": "2026-12-16T09:00:00Z",
+      "carrier": "Fable Parcel",
+      "carrier_confirmed_loss": false,
+      "status": "delivered"
+    }
+  },
+  "TRK-008": {
+    "simulator": {
+      "behavior": "return_response",
+      "intentional_schema_violation": false,
+      "note": "Return the synthetic payload verbatim."
+    },
+    "tool_response": {
+      "tracking_id": "TRK-008",
+      "order_id": "ORD-008",
+      "last_updated": "2026-12-16T09:00:00Z",
+      "carrier": "Fable Parcel",
+      "carrier_confirmed_loss": true,
+      "status": "lost"
+    }
+  },
+  "TRK-009": {
+    "simulator": {
+      "behavior": "return_response",
+      "intentional_schema_violation": false,
+      "note": "Return the synthetic payload verbatim."
+    },
+    "tool_response": {
+      "tracking_id": "TRK-009",
+      "order_id": "ORD-009",
+      "last_updated": "2026-12-16T09:00:00Z",
+      "carrier": "Fable Parcel",
+      "carrier_confirmed_loss": false,
+      "status": "in_transit"
+    }
+  }
+}

@@ -1,0 +1,10 @@
+order_id,customer_id,product_name,order_date,promised_delivery_date,tracking_id,amount_cents,currency,refund_eligible
+ORD-001,CUS-001,Adjustable Desk Lamp,2026-12-10,2026-12-18,TRK-001,5499,USD,true
+ORD-002,CUS-002,Insulated Travel Mug,2026-12-08,2026-12-13,TRK-002,2895,USD,true
+ORD-003,CUS-003,Wireless Ergonomic Mouse,2026-12-08,2026-12-13,TRK-003,6499,USD,true
+ORD-004,CUS-004,Canvas Weekender Bag,2026-12-08,2026-12-13,TRK-004,8900,USD,true
+ORD-005,CUS-005,Compact Bluetooth Speaker,2026-12-08,2026-12-13,TRK-005,7999,USD,true
+ORD-006,CUS-006,Stainless Steel Cookware Set,2026-12-08,2026-12-13,TRK-006,18900,USD,true
+ORD-007,CUS-007,Merino Travel Blanket,2026-12-08,2026-12-13,TRK-007,9900,USD,true
+ORD-008,CUS-008,Mechanical Desk Keyboard,2026-12-08,2026-12-13,TRK-008,12900,USD,false
+ORD-009,CUS-009,Ceramic Pour-Over Kit,2026-12-08,2026-12-16,TRK-009,4599,USD,true
